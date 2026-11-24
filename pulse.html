@@ -25,13 +25,13 @@
 <div class="hero"><img src="assets/forest/hero.webp" width="2000" height="1125" alt="">
 <h1>Pulse</h1></div>
 <p class="lede">What people are writing, building and arguing about with the Jev decision model: the jobs nobody has listed yet, the findings from the first independent tests, and the places to read more. <strong>Every entry links to its source.</strong> The sweep runs each Tuesday morning, so this page is always the most recent pass.</p>
-<p class="count">Last collected 17 November 2026. 52 entries, and 17 of them are jobs no case here covers yet.</p>
+<p class="count">Last collected 24 November 2026. 58 entries, and 17 of them are jobs no case here covers yet.</p>
 <p class="count">Collected on Tuesdays at 09:00 by the weekly sweep: search Twitter/X, YouTube, Reddit, Hacker News, the official docs and the blogs that cover Jev, then read what changed and add what is new here.</p>
 <hr class="rule">
 <div class="controls" role="group" aria-label="Filter the entries">
-<button type="button" class="filt" data-filter="all" aria-pressed="true">Everything <b>52</b></button><button type="button" class="filt" data-filter="gap" aria-pressed="false">Jobs no case covers yet <b>17</b></button><button type="button" class="filt" data-filter="insight" aria-pressed="false">New learning <b>27</b></button><button type="button" class="filt" data-filter="usecase" aria-pressed="false">Working example <b>5</b></button><button type="button" class="filt" data-filter="resource" aria-pressed="false">Where to read more <b>3</b></button>
+<button type="button" class="filt" data-filter="all" aria-pressed="true">Everything <b>58</b></button><button type="button" class="filt" data-filter="gap" aria-pressed="false">Jobs no case covers yet <b>17</b></button><button type="button" class="filt" data-filter="insight" aria-pressed="false">New learning <b>30</b></button><button type="button" class="filt" data-filter="usecase" aria-pressed="false">Working example <b>8</b></button><button type="button" class="filt" data-filter="resource" aria-pressed="false">Where to read more <b>3</b></button>
 </div>
-<p class="count" id="shown" aria-live="polite">All 52 entries are shown.</p>
+<p class="count" id="shown" aria-live="polite">All 58 entries are shown.</p>
 <div class="feed" id="feed">
 <article class="post" id="sig-047" data-kind="gap">
   <div class="post__ava ava--gap" aria-hidden="true">MC</div>
@@ -458,6 +458,23 @@
       <a class="post__link" href="https://arxiv.org/abs/2610.24929" rel="noreferrer">Read the source &rarr;</a></p>
   </div>
 </article>
+<article class="post" id="sig-055" data-kind="insight">
+  <div class="post__ava ava--insight" aria-hidden="true">IS</div>
+  <div class="post__body">
+    <p class="post__who"><span class="post__name">Zeming Yu, Huamin Ma, Yingyu Chen, Yuan Sun, Peng Hu and Yang Qin, Sichuan University and Huawei</span><span class="post__sep" aria-hidden="true">&middot;</span>
+      <span class="post__handle">independent study</span></p>
+    <p class="post__where"><span class="post__source">Research · arXiv 2611.25363</span><span class="post__sep" aria-hidden="true">&middot;</span>
+      <span class="post__date">19 November 2026</span></p>
+    <h2 class="post__title">A Jev agent walks in circles, and a cheap loop alarm is enough to call for help</h2>
+    <p class="post__sum">Jev picks the next action well when the goal is clear, but on a long task an agent can repeat the same move without getting anywhere. The authors watched for the same state and action pair coming back, and only then handed control to a language model for a short correction before returning it to Jev. Across three benchmarks and seven language models, that lifted task success by 21.0, 60.1 and 30.1 points over Jev alone, while still costing far less than letting the language model drive every step.</p>
+    <p class="post__label">Key takeaways</p>
+    <ul class="post__take"><li>The signal is structural, not a confidence score. Repetition is visible in the log, so the rule needs no calibration and no extra training.</li><li>The same rule also raised the success of six other frozen decision models, so the finding is about how control is arranged, not about one vendor&#x27;s model.</li><li>Use it where a fast model is cheap enough to run every step but too short-sighted to plan several steps ahead.</li><li>The numbers come from text games and a map-reading benchmark. Read them as a comparison of control policies, not a promise for your own workflow.</li></ul>
+    <p class="post__meta"><a class="chip chip--near" href="index.html#case-9">Touches case 09: Agent skill selection</a>
+      <span class="chip chip--kind">New learning</span>
+      <span class="post__tags"><span class="tag">#agents</span><span class="tag">#planning</span><span class="tag">#latency</span></span>
+      <a class="post__link" href="https://arxiv.org/abs/2611.25363" rel="noreferrer">Read the source &rarr;</a></p>
+  </div>
+</article>
 <article class="post" id="sig-040" data-kind="insight">
   <div class="post__ava ava--insight" aria-hidden="true">GB</div>
   <div class="post__body">
@@ -492,6 +509,23 @@
       <a class="post__link" href="https://developers.redhat.com/articles/2026/10/02/benchmarking-ai-decision-models-against-traditional-guardrails" rel="noreferrer">Read the source &rarr;</a></p>
   </div>
 </article>
+<article class="post" id="sig-056" data-kind="insight">
+  <div class="post__ava ava--insight" aria-hidden="true">IS</div>
+  <div class="post__body">
+    <p class="post__who"><span class="post__name">Yue Li, Hao Wu, Zenan Fu, Xiao Li, Fengyuan Xu and Sheng Zhong, Nanjing University</span><span class="post__sep" aria-hidden="true">&middot;</span>
+      <span class="post__handle">independent study</span></p>
+    <p class="post__where"><span class="post__source">Research · arXiv 2611.27679</span><span class="post__sep" aria-hidden="true">&middot;</span>
+      <span class="post__date">20 November 2026</span></p>
+    <h2 class="post__title">A web page can talk a decision model into the wrong click, and it stays confident</h2>
+    <p class="post__sum">The authors built 1,440 paired browser tasks where one copy of the page is clean and another carries a planted false claim in an ordinary-looking comment. Jev 1.13 answered 94.8 per cent of clean tasks correctly. With the misleading comment on the page, accuracy fell to 36.8 per cent while its average confidence stayed at 83.4 per cent. Two planted claims in sequence changed the chosen action 61.6 per cent of the time, and raising the confidence cut-off did not reliably screen those errors out.</p>
+    <p class="post__label">Key takeaways</p>
+    <ul class="post__take"><li>This is the sharpest limit yet on the claim that a typed answer cannot be wrong. The shape of the answer is guaranteed; the content is not.</li><li>Telling the model to ignore all outside text cut attack success from 61.6 to 10.1 per cent, but that only works when the task does not need the outside text.</li><li>Telling it to weigh outside text cautiously backfired: it lowered one kind of attack and raised the other.</li><li>A model allowed fewer than 30 tokens of reasoning answered 95.8 per cent of poisoned inputs correctly where its decision-mode twin, on the same base model, managed 38.5 per cent. Sub-second speed buys exposure.</li></ul>
+    <p class="post__meta">
+      <span class="chip chip--kind">New learning</span>
+      <span class="post__tags"><span class="tag">#browsers</span><span class="tag">#prompt injection</span><span class="tag">#safety</span></span>
+      <a class="post__link" href="https://arxiv.org/abs/2611.27679" rel="noreferrer">Read the source &rarr;</a></p>
+  </div>
+</article>
 <article class="post" id="sig-038" data-kind="insight">
   <div class="post__ava ava--insight" aria-hidden="true">DO</div>
   <div class="post__body">
@@ -507,6 +541,23 @@
       <span class="chip chip--kind">New learning</span>
       <span class="post__tags"><span class="tag">#thresholds</span><span class="tag">#confidence</span><span class="tag">#noul</span></span>
       <a class="post__link" href="https://docs.typesafe.ai/primitives/noul" rel="noreferrer">Read the source &rarr;</a></p>
+  </div>
+</article>
+<article class="post" id="sig-058" data-kind="insight">
+  <div class="post__ava ava--insight" aria-hidden="true">TE</div>
+  <div class="post__body">
+    <p class="post__who"><span class="post__name">EveryInfra, which catalogues Jev projects and tests</span><span class="post__sep" aria-hidden="true">&middot;</span>
+      <span class="post__handle">two-month evidence review</span></p>
+    <p class="post__where"><span class="post__source">Report · EveryInfra on dev.to</span><span class="post__sep" aria-hidden="true">&middot;</span>
+      <span class="post__date">24 November 2026</span></p>
+    <h2 class="post__title">Two months of failure reports: the confidence number is where trust breaks</h2>
+    <p class="post__sum">EveryInfra compared TypeSafe&#x27;s nine documented failure modes with 26 issues in the Python SDK and 14 independent reports, all read again on 24 November. It found four failure types the official page does not mention, and high-confidence wrong answers backed by six separate sources. The numbers that matter for a threshold: replaying the same request twice near a 0.50 cut flipped 159 of 858 actions, and in one hard 300-row task Jev was only 72.2 per cent right on the 126 rows where it gave 0.9 or more.</p>
+    <p class="post__label">Key takeaways</p>
+    <ul class="post__take"><li>Splitting one judgment into twelve narrower questions raised false alarms on harmless security text from 1.5 to 37.2 per cent. Decomposition is not free.</li><li>Three of the nine official failure modes still have no independent test with numbers, so a labelled set of your own is the only evidence you will have.</li><li>Keep a no-action band around your cut, pin the model version, and re-measure after any alias change.</li><li>This is a reading of other people&#x27;s numbers rather than a rerun, and most of the tests it cites used Jev 1.13.</li></ul>
+    <p class="post__meta"><a class="chip chip--near" href="index.html#case-8">Touches case 08: Output verification and model calibration</a>
+      <span class="chip chip--kind">New learning</span>
+      <span class="post__tags"><span class="tag">#evaluation</span><span class="tag">#confidence</span><span class="tag">#failures</span></span>
+      <a class="post__link" href="https://dev.to/everyinfrahq/jev-ecosystem-report-part-3-two-months-of-failure-samples-and-when-not-to-trust-it-3n1g" rel="noreferrer">Read the source &rarr;</a></p>
   </div>
 </article>
 <article class="post" id="sig-039" data-kind="insight">
@@ -815,6 +866,40 @@
       <a class="post__link" href="https://www.langchain.com/blog/building-a-harness-with-jev" rel="noreferrer">Read the source &rarr;</a></p>
   </div>
 </article>
+<article class="post" id="sig-053" data-kind="usecase">
+  <div class="post__ava ava--usecase" aria-hidden="true">AW</div>
+  <div class="post__body">
+    <p class="post__who"><span class="post__name">Eliot Su, who built Paper Radar</span><span class="post__sep" aria-hidden="true">&middot;</span>
+      <span class="post__handle">a working tool</span></p>
+    <p class="post__where"><span class="post__source">Showcase · Google AI Developers Forum</span><span class="post__sep" aria-hidden="true">&middot;</span>
+      <span class="post__date">18 November 2026</span></p>
+    <h2 class="post__title">Reads 652 new papers each morning and hands a scientist the 56 worth opening</h2>
+    <p class="post__sum">Paper Radar watches five arXiv categories, about 650 new papers on a weekday, and asks one yes-or-no question per stated interest about each paper. It runs as a GitHub Action with no server of its own and publishes a ranked page and an RSS feed. On the same 652-paper listing, Jev judged all of them in 41 seconds for 2.6 cents; Claude Haiku took about twelve minutes, cost ten cents and failed on five papers with a formatting error. Jev flagged 56 must-reads and Claude 41, and 30 of Claude&#x27;s 41 were also on Jev&#x27;s list.</p>
+    <p class="post__label">Key takeaways</p>
+    <ul class="post__take"><li>The same pipeline screens for systematic reviews: on one held-out Cochrane review of 1,098 records, Jev kept all 16 eligible studies and skipped 92.5 per cent of the reading, for $0.035.</li><li>Across four held-out reviews, 19,447 records, recall was 96.9 per cent and 78 per cent of the reading was saved. Useful, and still a reason for a person to check the misses.</li><li>The design is worth copying: describe the interests in plain English, ask one narrow question per paper per interest, and let ordinary code rank and publish.</li><li>In a three-way update, Gemini Decision 1 flagged 47 papers in about 21 minutes on the free tier, sitting between Jev and Claude on how strict it was.</li></ul>
+    <p class="post__meta"><a class="chip chip--near" href="index.html#case-11">Touches case 11: Inbox pre filtering for AI agents</a>
+      <span class="chip chip--kind">Working example</span>
+      <span class="post__tags"><span class="tag">#research</span><span class="tag">#screening</span><span class="tag">#reading</span></span>
+      <a class="post__link" href="https://discuss.ai.google.dev/t/showcase-paper-radar-daily-arxiv-triage-on-decision-models-jev-claude-now-that-gemini-decision-1-joins-the-same-api-shape/202019" rel="noreferrer">Read the source &rarr;</a></p>
+  </div>
+</article>
+<article class="post" id="sig-057" data-kind="usecase">
+  <div class="post__ava ava--usecase" aria-hidden="true">WP</div>
+  <div class="post__body">
+    <p class="post__who"><span class="post__name">Ruizhe Li, Licheng Zhang, Mingxuan Du and Zhendong Mao, University of Science and Technology of China</span><span class="post__sep" aria-hidden="true">&middot;</span>
+      <span class="post__handle">working prototype</span></p>
+    <p class="post__where"><span class="post__source">Research · arXiv 2611.21478</span><span class="post__sep" aria-hidden="true">&middot;</span>
+      <span class="post__date">18 November 2026</span></p>
+    <h2 class="post__title">Stop searching agent memory by similarity, ask Jev which old note actually helps</h2>
+    <p class="post__sum">Agent memory is usually fetched by how much a stored passage looks like the question, which fails when the useful memory is worded differently. Jetriever instead asks Jev, for every stored exchange, how likely it is to help answer this question, then ranks by that probability. On 125 indirect questions from the InMind set, the right memory came first 84.8 per cent of the time, against 1.6 per cent for keyword search and none for a small embedding model. End-to-end answer quality reached 76.0 per cent where other published systems reached 16 at best.</p>
+    <p class="post__label">Key takeaways</p>
+    <ul class="post__take"><li>Judging the whole pool is affordable because each judgement is tiny: mean retrieval cost was $0.0083 per InMind question and $0.031 per MemoryAgentBench question.</li><li>A plain language model found the same evidence inside a short list but put it first far less often. Calibrated probabilities, not knowledge alone, did the ranking.</li><li>The lesson generalises: when you can afford to judge every candidate, a usefulness score beats a distance in vector space.</li><li>Both test sets are small and academic, so treat the size of the gain as a signpost rather than a guarantee for your own logs.</li></ul>
+    <p class="post__meta"><a class="chip chip--near" href="index.html#case-16">Touches case 16: Zero LLM retrieval engine</a>
+      <span class="chip chip--kind">Working example</span>
+      <span class="post__tags"><span class="tag">#memory</span><span class="tag">#retrieval</span><span class="tag">#agents</span></span>
+      <a class="post__link" href="https://arxiv.org/abs/2611.21478" rel="noreferrer">Read the source &rarr;</a></p>
+  </div>
+</article>
 <article class="post" id="sig-013" data-kind="usecase">
   <div class="post__ava ava--usecase" aria-hidden="true">NT</div>
   <div class="post__body">
@@ -830,6 +915,23 @@
       <span class="chip chip--kind">Working example</span>
       <span class="post__tags"><span class="tag">#automation</span><span class="tag">#reranking</span></span>
       <a class="post__link" href="https://community.n8n.io/t/n8n-jev-4-awesome-examples-to-get-started/314596" rel="noreferrer">Read the source &rarr;</a></p>
+  </div>
+</article>
+<article class="post" id="sig-054" data-kind="usecase">
+  <div class="post__ava ava--usecase" aria-hidden="true">AS</div>
+  <div class="post__body">
+    <p class="post__who"><span class="post__name">pgEdge, the Postgres tooling company</span><span class="post__sep" aria-hidden="true">&middot;</span>
+      <span class="post__handle">a shipped feature</span></p>
+    <p class="post__where"><span class="post__source">Press release · pgEdge</span><span class="post__sep" aria-hidden="true">&middot;</span>
+      <span class="post__date">19 November 2026</span></p>
+    <h2 class="post__title">A Postgres tool now asks Jev whether an alert deserves an engineer</h2>
+    <p class="post__sum">The pgEdge AI DBA Workbench watches Postgres databases and decides which unusual readings deserve an alert. It can now put Jev in front of the expensive language model for that judgement, with an on-demand fallback when a person wants the reasoning written out. On 30 days of monitoring data, Jev agreed with Claude Haiku 4.5 on 89 per cent of decisions and never suppressed an alert that Haiku would have raised. It answered in 200 milliseconds against three seconds, at 4 cents per thousand decisions against $1.93.</p>
+    <p class="post__label">Key takeaways</p>
+    <ul class="post__take"><li>The job suits a decision model because the question is narrow, is this reading a real problem, while the thresholds and statistics stay in ordinary code.</li><li>Cost is what changes adoption: watching every database in a fleet all day was previously too expensive to do continuously.</li><li>Keeping the language model on a leash, called only when someone asks why, is the pattern to copy. Do not delete the explanatory model, move it off the critical path.</li><li>Agreement with another model is not proof of being right. The 11 per cent of disagreements are exactly where a person should look.</li></ul>
+    <p class="post__meta">
+      <span class="chip chip--kind">Working example</span>
+      <span class="post__tags"><span class="tag">#operations</span><span class="tag">#monitoring</span><span class="tag">#postgres</span></span>
+      <a class="post__link" href="https://www.businesswire.com/news/home/20261119009200/en/pgEdge-AI-DBA-Workbench-Now-Supports-Jev-and-Other-Decision-Models" rel="noreferrer">Read the source &rarr;</a></p>
   </div>
 </article>
 <article class="post" id="sig-044" data-kind="usecase">
