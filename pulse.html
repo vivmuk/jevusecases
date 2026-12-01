@@ -25,13 +25,13 @@
 <div class="hero"><img src="assets/forest/hero.webp" width="2000" height="1125" alt="">
 <h1>Pulse</h1></div>
 <p class="lede">What people are writing, building and arguing about with the Jev decision model: the jobs nobody has listed yet, the findings from the first independent tests, and the places to read more. <strong>Every entry links to its source.</strong> The sweep runs each Tuesday morning, so this page is always the most recent pass.</p>
-<p class="count">Last collected 24 November 2026. 58 entries, and 17 of them are jobs no case here covers yet.</p>
+<p class="count">Last collected 1 December 2026. 64 entries, and 17 of them are jobs no case here covers yet.</p>
 <p class="count">Collected on Tuesdays at 09:00 by the weekly sweep: search Twitter/X, YouTube, Reddit, Hacker News, the official docs and the blogs that cover Jev, then read what changed and add what is new here.</p>
 <hr class="rule">
 <div class="controls" role="group" aria-label="Filter the entries">
-<button type="button" class="filt" data-filter="all" aria-pressed="true">Everything <b>58</b></button><button type="button" class="filt" data-filter="gap" aria-pressed="false">Jobs no case covers yet <b>17</b></button><button type="button" class="filt" data-filter="insight" aria-pressed="false">New learning <b>30</b></button><button type="button" class="filt" data-filter="usecase" aria-pressed="false">Working example <b>8</b></button><button type="button" class="filt" data-filter="resource" aria-pressed="false">Where to read more <b>3</b></button>
+<button type="button" class="filt" data-filter="all" aria-pressed="true">Everything <b>64</b></button><button type="button" class="filt" data-filter="gap" aria-pressed="false">Jobs no case covers yet <b>17</b></button><button type="button" class="filt" data-filter="insight" aria-pressed="false">New learning <b>34</b></button><button type="button" class="filt" data-filter="usecase" aria-pressed="false">Working example <b>10</b></button><button type="button" class="filt" data-filter="resource" aria-pressed="false">Where to read more <b>3</b></button>
 </div>
-<p class="count" id="shown" aria-live="polite">All 58 entries are shown.</p>
+<p class="count" id="shown" aria-live="polite">All 64 entries are shown.</p>
 <div class="feed" id="feed">
 <article class="post" id="sig-047" data-kind="gap">
   <div class="post__ava ava--gap" aria-hidden="true">MC</div>
@@ -526,6 +526,23 @@
       <a class="post__link" href="https://arxiv.org/abs/2611.27679" rel="noreferrer">Read the source &rarr;</a></p>
   </div>
 </article>
+<article class="post" id="sig-059" data-kind="insight">
+  <div class="post__ava ava--insight" aria-hidden="true">AM</div>
+  <div class="post__body">
+    <p class="post__who"><span class="post__name">Debanjan Ganguly, senior software engineer at RudderStack</span><span class="post__sep" aria-hidden="true">&middot;</span>
+      <span class="post__handle">a month in shadow mode</span></p>
+    <p class="post__where"><span class="post__source">Engineering blog · RudderStack</span><span class="post__sep" aria-hidden="true">&middot;</span>
+      <span class="post__date">23 November 2026</span></p>
+    <h2 class="post__title">A model 50 times faster made the agent slower, because reading the facts is the bill</h2>
+    <p class="post__sum">RudderStack&#x27;s marketing agent picks the next step for each customer. For a month a second version ran silently beside it: one language model gathered the facts, then Jev scored each option and the first option at 0.5 or more won. Jev&#x27;s two requests took 0.07 seconds and cost $0.00015, yet a typical decision went from 4.5 seconds to 7.2 and from $0.00383 to $0.00411.</p>
+    <p class="post__label">Key takeaways</p>
+    <ul class="post__take"><li>About three-quarters of the cost of a decision is the model reading its context and tool results; the final answer is a fifth at most. Making the answer free leaves the bill almost unchanged.</li><li>Jev cannot look anything up. Everything it judges must already be inside the request, within 32,000 tokens by default, so something else has to fetch the facts, and that step cost about as much as the whole old agent.</li><li>The two-step version was slower on 81 per cent of the 9,600 decisions they compared, and the evidence step caused almost all of it.</li><li>The clean split did pay in one way: it exposed a bug where an older event pushed off the recent list was read as never having happened. A one-line prompt fix.</li><li>Their next attempt puts Jev where the facts already are: clearing the obvious messages so a language model only sees the hard ones.</li></ul>
+    <p class="post__meta"><a class="chip chip--near" href="index.html#case-9">Touches case 09: Agent skill selection</a>
+      <span class="chip chip--kind">New learning</span>
+      <span class="post__tags"><span class="tag">#cost</span><span class="tag">#agents</span><span class="tag">#production</span></span>
+      <a class="post__link" href="https://www.rudderstack.com/blog/faster-decision-model-made-our-agent-slower/" rel="noreferrer">Read the source &rarr;</a></p>
+  </div>
+</article>
 <article class="post" id="sig-038" data-kind="insight">
   <div class="post__ava ava--insight" aria-hidden="true">DO</div>
   <div class="post__body">
@@ -558,6 +575,57 @@
       <span class="chip chip--kind">New learning</span>
       <span class="post__tags"><span class="tag">#evaluation</span><span class="tag">#confidence</span><span class="tag">#failures</span></span>
       <a class="post__link" href="https://dev.to/everyinfrahq/jev-ecosystem-report-part-3-two-months-of-failure-samples-and-when-not-to-trust-it-3n1g" rel="noreferrer">Read the source &rarr;</a></p>
+  </div>
+</article>
+<article class="post" id="sig-064" data-kind="insight">
+  <div class="post__ava ava--insight" aria-hidden="true">IS</div>
+  <div class="post__body">
+    <p class="post__who"><span class="post__name">Christoph Weisser and Fabian Lukassen</span><span class="post__sep" aria-hidden="true">&middot;</span>
+      <span class="post__handle">independent study</span></p>
+    <p class="post__where"><span class="post__source">Research · arXiv 2611.35810</span><span class="post__sep" aria-hidden="true">&middot;</span>
+      <span class="post__date">26 November 2026</span></p>
+    <h2 class="post__title">Six decision models spot a customer who is leaving as well as the best language model, at a fourteenth of the price</h2>
+    <p class="post__sum">The authors asked 16 vendor decision models, seven prompted language models and two trained classifiers one question about chatbot messages: is this customer about to leave, and should a person take over? The six best decision models reached F1 scores of 0.93 to 0.95, level with the best language model, and held 95 per cent accuracy while deciding 96 to 100 per cent of messages without a person. A decision took 0.26 to 0.60 seconds and cost at most a fourteenth of the language model.</p>
+    <p class="post__label">Key takeaways</p>
+    <ul class="post__take"><li>Quality varied widely between vendors, so which model you pick matters more than the category.</li><li>The hard case is a message that means churn for one provider and a new customer for another. On those, fine-tuned open models did worse than the language model they were built from.</li><li>The confidence score is what makes the hand-off possible: act automatically on the clear messages and send only the doubtful ones to staff.</li><li>The paper reports the best six as a group rather than naming a winner, and the corpus is English only.</li></ul>
+    <p class="post__meta"><a class="chip chip--near" href="index.html#case-5">Touches case 05: Churn risk profiling</a>
+      <span class="chip chip--kind">New learning</span>
+      <span class="post__tags"><span class="tag">#support</span><span class="tag">#churn</span><span class="tag">#benchmark</span></span>
+      <a class="post__link" href="https://arxiv.org/abs/2611.35810" rel="noreferrer">Read the source &rarr;</a></p>
+  </div>
+</article>
+<article class="post" id="sig-062" data-kind="insight">
+  <div class="post__ava ava--insight" aria-hidden="true">IS</div>
+  <div class="post__body">
+    <p class="post__who"><span class="post__name">Tongxi Wu, Kai Chen, Yukun Wang, Xinfeng Li, Yanqi Bao and Yang Gao</span><span class="post__sep" aria-hidden="true">&middot;</span>
+      <span class="post__handle">independent study</span></p>
+    <p class="post__where"><span class="post__source">Research · arXiv 2611.39088</span><span class="post__sep" aria-hidden="true">&middot;</span>
+      <span class="post__date">28 November 2026</span></p>
+    <h2 class="post__title">The same Jev decision helps one agent and hurts another, and flips again on a different task</h2>
+    <p class="post__sum">Six host language models ran three benchmark suites, with ten kinds of decision handed to Jev at chosen points. Delegation sometimes narrowed the gap to a stronger model and sometimes widened it; the direction depended on which model was hosting and which workflow it sat in. Handing over more decisions did not reliably save the host&#x27;s tokens.</p>
+    <p class="post__label">Key takeaways</p>
+    <ul class="post__take"><li>There is no single answer to whether Jev helps an agent. The effect changes sign with the host and the task, so a demo on one setup proves little.</li><li>Part of any gain came from the workflow being rearranged around the decision rather than from Jev&#x27;s judgment, which means you have to measure the loop, not the model.</li><li>Pick the two or three steps where the host keeps re-reasoning, test with and without, and leave the other decisions alone.</li><li>The code and the ten decision functions are published, so the comparison can be repeated on your own workload.</li></ul>
+    <p class="post__meta"><a class="chip chip--near" href="index.html#case-10">Touches case 10: Intelligent multi model routing</a>
+      <span class="chip chip--kind">New learning</span>
+      <span class="post__tags"><span class="tag">#agents</span><span class="tag">#delegation</span><span class="tag">#benchmark</span></span>
+      <a class="post__link" href="https://arxiv.org/abs/2611.39088" rel="noreferrer">Read the source &rarr;</a></p>
+  </div>
+</article>
+<article class="post" id="sig-061" data-kind="insight">
+  <div class="post__ava ava--insight" aria-hidden="true">IS</div>
+  <div class="post__body">
+    <p class="post__who"><span class="post__name">Benjamin Jacob Bodner</span><span class="post__sep" aria-hidden="true">&middot;</span>
+      <span class="post__handle">independent study</span></p>
+    <p class="post__where"><span class="post__source">Research · arXiv 2611.39712</span><span class="post__sep" aria-hidden="true">&middot;</span>
+      <span class="post__date">29 November 2026</span></p>
+    <h2 class="post__title">Personas and politeness buy nothing; one line describing each option buys up to 25 points</h2>
+    <p class="post__sum">The author screened 60 ways of shaping a request on Jev, then retested the useful ones on 12 datasets with 8 decision models and 4 local ones. Two changes held up everywhere: a few similar labelled examples raised accuracy 6 to 11 points on Jev, and a one-line description beside a vague or made-up option name raised it 10.7 to 25 points.</p>
+    <p class="post__label">Key takeaways</p>
+    <ul class="post__take"><li>Dressing up the request did almost nothing. Personas, politeness and capitals moved accuracy by less than 2 points.</li><li>The description is only needed when the option names are unclear. With clear names it added little.</li><li>Bad examples are worse than none. With 30 per cent of the example pool mislabelled, Jev lost 7 points and six other models lost 12.6 on average.</li><li>Twelve datasets and one author, so read the sizes as a direction; the four private sets are not published.</li></ul>
+    <p class="post__meta">
+      <span class="chip chip--kind">New learning</span>
+      <span class="post__tags"><span class="tag">#prompting</span><span class="tag">#accuracy</span><span class="tag">#measurement</span></span>
+      <a class="post__link" href="https://arxiv.org/abs/2611.39712" rel="noreferrer">Read the source &rarr;</a></p>
   </div>
 </article>
 <article class="post" id="sig-039" data-kind="insight">
@@ -932,6 +1000,40 @@
       <span class="chip chip--kind">Working example</span>
       <span class="post__tags"><span class="tag">#operations</span><span class="tag">#monitoring</span><span class="tag">#postgres</span></span>
       <a class="post__link" href="https://www.businesswire.com/news/home/20261119009200/en/pgEdge-AI-DBA-Workbench-Now-Supports-Jev-and-Other-Decision-Models" rel="noreferrer">Read the source &rarr;</a></p>
+  </div>
+</article>
+<article class="post" id="sig-060" data-kind="usecase">
+  <div class="post__ava ava--usecase" aria-hidden="true">AR</div>
+  <div class="post__body">
+    <p class="post__who"><span class="post__name">Adam Harvey, software engineer for the Rust security initiative</span><span class="post__sep" aria-hidden="true">&middot;</span>
+      <span class="post__handle">a running service</span></p>
+    <p class="post__where"><span class="post__source">Blog · The Rust Foundation</span><span class="post__sep" aria-hidden="true">&middot;</span>
+      <span class="post__date">23 November 2026</span></p>
+    <h2 class="post__title">Every new Rust package now gets a malware score, and a cut-off at 0.9 removes the noise</h2>
+    <p class="post__sum">The Rust Foundation scores every file published to crates.io on one question: does this look actively malicious? In eleven days it read 135,548 crate files from the package firehose. Nothing is taken down automatically; each hit goes to a person, and then to the normal review process.</p>
+    <p class="post__label">Key takeaways</p>
+    <ul class="post__take"><li>The threshold table is the finding. At 0.35 there were 332 flags for 4 real ones, so 99 per cent were noise. At 0.7 it was 15 flags for the same 4. At 0.9 it was 4 flags and all 4 were real.</li><li>Cheap enough to run on everything is the whole point. The post says the same job through a frontier language model would have been too expensive to try.</li><li>Misses cannot be measured here: too many packages, too few bad ones to sample. They plan to estimate that rate in January from other people&#x27;s reports.</li><li>The shape to copy: score everything cheaply, set the human queue high, and keep every action manual.</li></ul>
+    <p class="post__meta">
+      <span class="chip chip--kind">Working example</span>
+      <span class="post__tags"><span class="tag">#security</span><span class="tag">#supply chain</span><span class="tag">#threshold</span></span>
+      <a class="post__link" href="https://rustfoundation.org/media/needles-haystacks-and-numbers-between-0-and-1/" rel="noreferrer">Read the source &rarr;</a></p>
+  </div>
+</article>
+<article class="post" id="sig-063" data-kind="usecase">
+  <div class="post__ava ava--usecase" aria-hidden="true">AS</div>
+  <div class="post__body">
+    <p class="post__who"><span class="post__name">ianTPE, who charts topics on Hacker News</span><span class="post__sep" aria-hidden="true">&middot;</span>
+      <span class="post__handle">a side project</span></p>
+    <p class="post__where"><span class="post__source">Write-up · GitHub, ianTPE/hn-topic-race</span><span class="post__sep" aria-hidden="true">&middot;</span>
+      <span class="post__date">27 November 2026</span></p>
+    <h2 class="post__title">Counting the programming language Go on Hacker News: 236,000 messy posts judged for $4.50</h2>
+    <p class="post__sum">A chart of programming languages on Hacker News was missing Go, because searching for &quot;go&quot; mostly finds ordinary English: in October 2026 about 14,000 posts used the word and fewer than 150 wrote &quot;golang&quot;. Simple text rules sorted the obvious cases, roughly three-quarters of the pile, and Jev judged the middle: 236,000 items, each a 300-character window around the word plus the thread&#x27;s title.</p>
+    <p class="post__label">Key takeaways</p>
+    <ul class="post__take"><li>Anything scoring 0.7 or higher counted as Go, which put the five-year total at about 76,500 mentions.</li><li>The full run read about 107 million input tokens, cost roughly $4.50 and took about 80 minutes, work no language model could do at that price.</li><li>The cheap rules were wrong in both directions, keeping &quot;go get a job&quot; and dropping &quot;Rust or Go&quot;, and a small sample check caught it before the full run.</li><li>The result overturned the author&#x27;s hunch: people did not drift from &quot;go&quot; to &quot;golang&quot;. That share peaked at a quarter and fell back to one in eight by 2026.</li></ul>
+    <p class="post__meta">
+      <span class="chip chip--kind">Working example</span>
+      <span class="post__tags"><span class="tag">#text</span><span class="tag">#counting</span><span class="tag">#cost</span></span>
+      <a class="post__link" href="https://github.com/ianTPE/hn-topic-race/blob/main/docs/counting-go.md" rel="noreferrer">Read the source &rarr;</a></p>
   </div>
 </article>
 <article class="post" id="sig-044" data-kind="usecase">

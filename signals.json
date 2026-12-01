@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-24",
+  "updated": "2026-12-01",
   "collector": "Collected on Tuesdays at 09:00 by the weekly sweep: search Twitter/X, YouTube, Reddit, Hacker News, the official docs and the blogs that cover Jev, then read what changed and add what is new here.",
   "items": [
     {
@@ -702,6 +702,98 @@
     },
     {
       "kind": "insight",
+      "source": "Research · arXiv 2611.39712",
+      "author": "Benjamin Jacob Bodner",
+      "handle": "independent study",
+      "title": "Personas and politeness buy nothing; one line describing each option buys up to 25 points",
+      "url": "https://arxiv.org/abs/2611.39712",
+      "date": "29 November 2026",
+      "summary": "The author screened 60 ways of shaping a request on Jev, then retested the useful ones on 12 datasets with 8 decision models and 4 local ones. Two changes held up everywhere: a few similar labelled examples raised accuracy 6 to 11 points on Jev, and a one-line description beside a vague or made-up option name raised it 10.7 to 25 points.",
+      "takeaways": [
+        "Dressing up the request did almost nothing. Personas, politeness and capitals moved accuracy by less than 2 points.",
+        "The description is only needed when the option names are unclear. With clear names it added little.",
+        "Bad examples are worse than none. With 30 per cent of the example pool mislabelled, Jev lost 7 points and six other models lost 12.6 on average.",
+        "Twelve datasets and one author, so read the sizes as a direction; the four private sets are not published."
+      ],
+      "near": null,
+      "tags": [
+        "prompting",
+        "accuracy",
+        "measurement"
+      ],
+      "id": "sig-061"
+    },
+    {
+      "kind": "insight",
+      "source": "Research · arXiv 2611.39088",
+      "author": "Tongxi Wu, Kai Chen, Yukun Wang, Xinfeng Li, Yanqi Bao and Yang Gao",
+      "handle": "independent study",
+      "title": "The same Jev decision helps one agent and hurts another, and flips again on a different task",
+      "url": "https://arxiv.org/abs/2611.39088",
+      "date": "28 November 2026",
+      "summary": "Six host language models ran three benchmark suites, with ten kinds of decision handed to Jev at chosen points. Delegation sometimes narrowed the gap to a stronger model and sometimes widened it; the direction depended on which model was hosting and which workflow it sat in. Handing over more decisions did not reliably save the host's tokens.",
+      "takeaways": [
+        "There is no single answer to whether Jev helps an agent. The effect changes sign with the host and the task, so a demo on one setup proves little.",
+        "Part of any gain came from the workflow being rearranged around the decision rather than from Jev's judgment, which means you have to measure the loop, not the model.",
+        "Pick the two or three steps where the host keeps re-reasoning, test with and without, and leave the other decisions alone.",
+        "The code and the ten decision functions are published, so the comparison can be repeated on your own workload."
+      ],
+      "near": 10,
+      "tags": [
+        "agents",
+        "delegation",
+        "benchmark"
+      ],
+      "id": "sig-062"
+    },
+    {
+      "kind": "usecase",
+      "source": "Write-up · GitHub, ianTPE/hn-topic-race",
+      "author": "ianTPE, who charts topics on Hacker News",
+      "handle": "a side project",
+      "title": "Counting the programming language Go on Hacker News: 236,000 messy posts judged for $4.50",
+      "url": "https://github.com/ianTPE/hn-topic-race/blob/main/docs/counting-go.md",
+      "date": "27 November 2026",
+      "summary": "A chart of programming languages on Hacker News was missing Go, because searching for \"go\" mostly finds ordinary English: in October 2026 about 14,000 posts used the word and fewer than 150 wrote \"golang\". Simple text rules sorted the obvious cases, roughly three-quarters of the pile, and Jev judged the middle: 236,000 items, each a 300-character window around the word plus the thread's title.",
+      "takeaways": [
+        "Anything scoring 0.7 or higher counted as Go, which put the five-year total at about 76,500 mentions.",
+        "The full run read about 107 million input tokens, cost roughly $4.50 and took about 80 minutes, work no language model could do at that price.",
+        "The cheap rules were wrong in both directions, keeping \"go get a job\" and dropping \"Rust or Go\", and a small sample check caught it before the full run.",
+        "The result overturned the author's hunch: people did not drift from \"go\" to \"golang\". That share peaked at a quarter and fell back to one in eight by 2026."
+      ],
+      "near": null,
+      "tags": [
+        "text",
+        "counting",
+        "cost"
+      ],
+      "id": "sig-063"
+    },
+    {
+      "kind": "insight",
+      "source": "Research · arXiv 2611.35810",
+      "author": "Christoph Weisser and Fabian Lukassen",
+      "handle": "independent study",
+      "title": "Six decision models spot a customer who is leaving as well as the best language model, at a fourteenth of the price",
+      "url": "https://arxiv.org/abs/2611.35810",
+      "date": "26 November 2026",
+      "summary": "The authors asked 16 vendor decision models, seven prompted language models and two trained classifiers one question about chatbot messages: is this customer about to leave, and should a person take over? The six best decision models reached F1 scores of 0.93 to 0.95, level with the best language model, and held 95 per cent accuracy while deciding 96 to 100 per cent of messages without a person. A decision took 0.26 to 0.60 seconds and cost at most a fourteenth of the language model.",
+      "takeaways": [
+        "Quality varied widely between vendors, so which model you pick matters more than the category.",
+        "The hard case is a message that means churn for one provider and a new customer for another. On those, fine-tuned open models did worse than the language model they were built from.",
+        "The confidence score is what makes the hand-off possible: act automatically on the clear messages and send only the doubtful ones to staff.",
+        "The paper reports the best six as a group rather than naming a winner, and the corpus is English only."
+      ],
+      "near": 5,
+      "tags": [
+        "support",
+        "churn",
+        "benchmark"
+      ],
+      "id": "sig-064"
+    },
+    {
+      "kind": "insight",
       "source": "Report · EveryInfra on dev.to",
       "author": "EveryInfra, which catalogues Jev projects and tests",
       "handle": "two-month evidence review",
@@ -745,6 +837,53 @@
         "noul"
       ],
       "id": "sig-038"
+    },
+    {
+      "kind": "insight",
+      "source": "Engineering blog · RudderStack",
+      "author": "Debanjan Ganguly, senior software engineer at RudderStack",
+      "handle": "a month in shadow mode",
+      "title": "A model 50 times faster made the agent slower, because reading the facts is the bill",
+      "url": "https://www.rudderstack.com/blog/faster-decision-model-made-our-agent-slower/",
+      "date": "23 November 2026",
+      "summary": "RudderStack's marketing agent picks the next step for each customer. For a month a second version ran silently beside it: one language model gathered the facts, then Jev scored each option and the first option at 0.5 or more won. Jev's two requests took 0.07 seconds and cost $0.00015, yet a typical decision went from 4.5 seconds to 7.2 and from $0.00383 to $0.00411.",
+      "takeaways": [
+        "About three-quarters of the cost of a decision is the model reading its context and tool results; the final answer is a fifth at most. Making the answer free leaves the bill almost unchanged.",
+        "Jev cannot look anything up. Everything it judges must already be inside the request, within 32,000 tokens by default, so something else has to fetch the facts, and that step cost about as much as the whole old agent.",
+        "The two-step version was slower on 81 per cent of the 9,600 decisions they compared, and the evidence step caused almost all of it.",
+        "The clean split did pay in one way: it exposed a bug where an older event pushed off the recent list was read as never having happened. A one-line prompt fix.",
+        "Their next attempt puts Jev where the facts already are: clearing the obvious messages so a language model only sees the hard ones."
+      ],
+      "near": 9,
+      "tags": [
+        "cost",
+        "agents",
+        "production"
+      ],
+      "id": "sig-059"
+    },
+    {
+      "kind": "usecase",
+      "source": "Blog · The Rust Foundation",
+      "author": "Adam Harvey, software engineer for the Rust security initiative",
+      "handle": "a running service",
+      "title": "Every new Rust package now gets a malware score, and a cut-off at 0.9 removes the noise",
+      "url": "https://rustfoundation.org/media/needles-haystacks-and-numbers-between-0-and-1/",
+      "date": "23 November 2026",
+      "summary": "The Rust Foundation scores every file published to crates.io on one question: does this look actively malicious? In eleven days it read 135,548 crate files from the package firehose. Nothing is taken down automatically; each hit goes to a person, and then to the normal review process.",
+      "takeaways": [
+        "The threshold table is the finding. At 0.35 there were 332 flags for 4 real ones, so 99 per cent were noise. At 0.7 it was 15 flags for the same 4. At 0.9 it was 4 flags and all 4 were real.",
+        "Cheap enough to run on everything is the whole point. The post says the same job through a frontier language model would have been too expensive to try.",
+        "Misses cannot be measured here: too many packages, too few bad ones to sample. They plan to estimate that rate in January from other people's reports.",
+        "The shape to copy: score everything cheaply, set the human queue high, and keep every action manual."
+      ],
+      "near": null,
+      "tags": [
+        "security",
+        "supply chain",
+        "threshold"
+      ],
+      "id": "sig-060"
     },
     {
       "kind": "insight",
